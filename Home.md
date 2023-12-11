@@ -47,7 +47,6 @@ Welcome to the 7376222IT128 wiki!
 ![image](https://github.com/DHANYADEVISIVARAJ/DHANYADEVI_SIVARAJ/assets/153416114/e66c47cb-f386-4639-a54c-9a29bb1b4c41)
  ![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/21902747-a7f2-4509-8b3e-468a509a7e2e)
  
- ![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/8a454f5b-3987-49f9-820a-80c85a99cd4e)
  
  ![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/0a2785ca-2156-4291-8048-1e3daf4f48ea)
 
