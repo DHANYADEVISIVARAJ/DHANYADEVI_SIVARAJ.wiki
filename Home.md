@@ -9,7 +9,7 @@ Welcome to the 7376222IT128 wiki!
  Git Install Prompt:
 
    
-![image](https://github.com/DHANYADEVISIVARAJ/DHANYADEVI_SIVARAJ/assets/153416114/f36e3def-e09a-499d-b66a-4e2aadc6a3a2)
+![image](https://github.com/DHANYADEVISIVARAJ/DHANYADEVI_SIVARAJ/assets/153416114/c904b61a-68ea-49e9-a6b7-aab6b78d8dbb)
 
 
 
