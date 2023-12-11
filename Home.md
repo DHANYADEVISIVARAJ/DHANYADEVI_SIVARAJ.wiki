@@ -60,5 +60,28 @@ comments
 2. ![image](https://github.com/DHANYADEVISIVARAJ/DHANYADEVI_SIVARAJ/assets/153416114/a9e138f8-e67a-411d-871e-acc4b749e410)
 3. ![image](https://github.com/DHANYADEVISIVARAJ/DHANYADEVI_SIVARAJ/assets/153416114/6aeee971-016b-491a-8c70-a6938930f35f)
 4. ![image](https://github.com/DHANYADEVISIVARAJ/DHANYADEVI_SIVARAJ/assets/153416114/88c0b057-1d48-4d49-a282-d9083a922140)
+create a folder nodejs-express-mongodb
+comments
+1. ![image](https://github.com/DHANYADEVISIVARAJ/DHANYADEVI_SIVARAJ/assets/153416114/5aecdbaf-0ff2-4762-81b5-9848f1d91067)
+2. ![image](https://github.com/DHANYADEVISIVARAJ/DHANYADEVI_SIVARAJ/assets/153416114/cfda9005-2cb1-4b45-b606-dcd01855f52f)
+3. ![image](https://github.com/DHANYADEVISIVARAJ/DHANYADEVI_SIVARAJ/assets/153416114/2e5bafbe-ff63-4e2d-bea7-ed084cd83f89)
+4. ![image](https://github.com/DHANYADEVISIVARAJ/DHANYADEVI_SIVARAJ/assets/153416114/7dd39533-fed1-46aa-b90e-7904828886eb)
+5.![image](https://github.com/DHANYADEVISIVARAJ/DHANYADEVI_SIVARAJ/assets/153416114/2d887e5b-b840-4260-b57d-a2ea9a66a6d1)
+Output
+![image](https://github.com/DHANYADEVISIVARAJ/DHANYADEVI_SIVARAJ/assets/153416114/f50c6586-9856-4b1b-8621-182457ba9157)
+1. 
+![image](https://github.com/DHANYADEVISIVARAJ/DHANYADEVI_SIVARAJ/assets/153416114/4a06923c-86f3-451f-bf38-23260b0e1212)
+POSTMAN
+1. Go to home page in postman and select get and type localhost:8080
+OUTPUT
+![image](https://github.com/DHANYADEVISIVARAJ/DHANYADEVI_SIVARAJ/assets/153416114/ecb50e7d-e631-4bc7-ad26-29d9e30b9e78)
+2. 
+![image](https://github.com/DHANYADEVISIVARAJ/DHANYADEVI_SIVARAJ/assets/153416114/b7f60663-8059-41dd-8872-10e072805985)
+
+ 
+
+
+
+
 
 
