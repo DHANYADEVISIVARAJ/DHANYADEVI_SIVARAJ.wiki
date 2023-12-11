@@ -44,12 +44,9 @@ Welcome to the 7376222IT128 wiki!
  ScreenShots:
    
 ![image](https://github.com/DHANYADEVISIVARAJ/DHANYADEVI_SIVARAJ/assets/153416114/2d491321-0f5e-400e-8846-bbdf74c86e1a) 
-![image](https://github.com/DHANYADEVISIVARAJ/DHANYADEVI_SIVARAJ/assets/153416114/e66c47cb-f386-4639-a54c-9a29bb1b4c41)
- ![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/21902747-a7f2-4509-8b3e-468a509a7e2e)
+![image](https://github.com/DHANYADEVISIVARAJ/DHANYADEVI_SIVARAJ/assets/153416114/e66c47cb-f386-4639-a54c-9a29bb1b4c41) 
  
- 
- ![image](https://github.com/aswithakanagaraj/7376222IT115/assets/118539646/0a2785ca-2156-4291-8048-1e3daf4f48ea)
-
+![image](https://github.com/DHANYADEVISIVARAJ/DHANYADEVI_SIVARAJ/assets/153416114/25fb1894-b513-4ead-976c-a64b86808c2e)
 EXPRESS JS:
    1. Create a expressjs Directory
    2. Write the REST code in index sub directory
